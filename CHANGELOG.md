@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.2](https://github.com/Toandos/applications/compare/v1.2.1...v1.2.2) (2026-11-29)
+
+
+### Bug Fixes
+
+* nx.json following invalid schema ([b9d462d](https://github.com/Toandos/applications/commit/b9d462dbe015ffd40943dc6fd51fc4fbb13c45dc))
+
 ## [1.2.1](https://github.com/Toandos/applications/compare/v1.2.0...v1.2.1) (2026-11-29)
 
 
