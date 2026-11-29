@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/Toandos/applications/compare/v1.2.0...v1.2.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* Nx version applied incorrectly ([8dbe3f9](https://github.com/Toandos/applications/commit/8dbe3f9c14eee18b27b1ff898101d49a108a6eaf))
+
 ## [1.2.0](https://github.com/Toandos/applications/compare/v1.1.1...v1.2.0) (2026-11-22)
 
 
