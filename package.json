@@ -16,7 +16,7 @@
     "@bufbuild/buf@1.75.0": true
   },
   "workspaces": [
-    "libs/ts/apis",
-    "ui/*"
+    "libs/*",
+    "apps/*"
   ]
 }
