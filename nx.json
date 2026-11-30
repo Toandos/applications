@@ -26,17 +26,27 @@
           "watchDepsName": "watch-deps"
         }
       }
-    }
+    },
+    "@nx-go/nx-go"
   ],
   "targetDefaults": {
     "docker:build": {
       "dependsOn": [
         "build"
       ]
+    },
+    "@nx-go/nx-go:build": {
+      "outputs": ["{projectRoot}/dist"],
+      "options": {
+        "outputPath": "dist/app"
+      }
     }
   },
   "release": {
-    "projects": ["libs/*", "services/*", "ui/*"],
+    "projects": [
+      "libs/*",
+      "apps/*"
+    ],
     "projectsRelationship": "fixed",
     "version": {
       "git": {

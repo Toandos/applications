@@ -3,6 +3,8 @@
   "version": "0.0.0",
   "private": true,
   "devDependencies": {
+    "@bufbuild/buf": "^1.75.0",
+    "@nx-go/nx-go": "^24.0.0",
     "@nx/docker": "^24.0.6",
     "@nx/js": "^24.0.6",
     "@swc/helpers": "~0.5.18",
@@ -16,6 +18,5 @@
   "workspaces": [
     "libs/ts/apis",
     "ui/*"
-  ],
-  "dependencies": {}
+  ]
 }

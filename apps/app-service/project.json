@@ -1,0 +1,13 @@
+{
+    "$schema": "../../node_modules/nx/schemas/project-schema.json",
+    "name": "@toando/app-service",
+    "projectType": "application",
+    "targets": {
+        "build": {
+            "dependsOn":[
+                "^build",
+                { "projects": ["@toando/apis"], "target": "generate-go" }
+            ]
+        }
+    }
+}

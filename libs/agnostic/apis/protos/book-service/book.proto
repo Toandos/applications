@@ -2,8 +2,6 @@ syntax = "proto3";
 
 package toando.books.v1alpha1;
 
-option go_package = "github.com/Toandos/toando/apis/books/v1alpha1;booksv1alpha1";
-
 service BookService {
     rpc CreateBook(CreateBookRequest) returns (Book);
     rpc GetBook(GetBookRequest) returns (Book);

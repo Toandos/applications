@@ -1,0 +1,37 @@
+{
+    "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+    "name": "@toando/apis",
+    "projectType": "library",
+    "targets": {
+        "generate-ts": {
+            "command": "buf generate",
+            "options": {
+                "cwd": "{projectRoot}/bindings/ts"
+            },
+            "inputs": [
+                "{projectRoot}/bindings/ts/buf.gen.yaml",
+                "{projectRoot}/protos/buf.yaml",
+                "{projectRoot}/protos/**/*.proto"
+            ],
+            "outputs": [
+                "{projectRoot}/bindings/ts/generated"
+            ],
+            "cache": true
+        },
+        "generate-go": {
+            "command": "buf generate",
+            "options": {
+                "cwd": "{projectRoot}/bindings/go"
+            },
+            "inputs": [
+                "{projectRoot}/bindings/go/buf.gen.yaml",
+                "{projectRoot}/protos/buf.yaml",
+                "{projectRoot}/protos/**/*.proto"
+            ],
+            "outputs": [
+                "{projectRoot}/bindings/go/generated"
+            ],
+            "cache": true
+        }
+    }
+}

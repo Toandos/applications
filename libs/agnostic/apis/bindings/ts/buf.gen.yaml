@@ -3,7 +3,7 @@ version: v2
 clean: true
 
 inputs:
-  - directory: ../../../apis
+  - directory: ../../protos
 
 plugins:
   - remote: buf.build/bufbuild/es:v2.15.0
