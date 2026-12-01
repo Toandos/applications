@@ -3,8 +3,8 @@ package main
 import (
 	"context"
 
-	booksv1alpha1 "toando.de/toando/apis/generated/book-service/v1alpha1"
-	booksv1alpha1connect "toando.de/toando/apis/generated/book-service/v1alpha1/booksv1alpha1connect"
+	booksv1alpha1 "toando.de/toando/apis/generated/book_service/v1alpha1"
+	booksv1alpha1connect "toando.de/toando/apis/generated/book_service/v1alpha1/booksv1alpha1connect"
 )
 
 type Handler struct{}

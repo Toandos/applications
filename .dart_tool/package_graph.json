@@ -1,8 +1,8 @@
 {
   "roots": [
-    "apis",
     "applications",
-    "hub"
+    "hub",
+    "toando_apis"
   ],
   "packages": [
     {
@@ -15,10 +15,10 @@
       "name": "hub",
       "version": "1.0.0",
       "dependencies": [
-        "apis",
         "flutter",
         "flutter_inappwebview",
-        "material_symbols_icons"
+        "material_symbols_icons",
+        "toando_apis"
       ],
       "devDependencies": [
         "flutter_lints",
@@ -26,7 +26,7 @@
       ]
     },
     {
-      "name": "apis",
+      "name": "toando_apis",
       "version": "0.0.0",
       "dependencies": [
         "connectrpc"

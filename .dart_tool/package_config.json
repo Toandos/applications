@@ -266,7 +266,7 @@
       "languageVersion": "3.13"
     },
     {
-      "name": "apis",
+      "name": "toando_apis",
       "rootUri": "../libs/agnostic/apis/bindings/dart",
       "packageUri": "lib/",
       "languageVersion": "3.13"

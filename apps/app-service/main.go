@@ -6,7 +6,7 @@ import (
 
 	"connectrpc.com/connect/v2"
 	"connectrpc.com/connect/v2/connecthttp"
-	hostingv1alpha1connect "toando.de/toando/apis/generated/app-service/v1alpha1/hostingv1alpha1connect"
+	hostingv1alpha1connect "toando.de/toando/apis/generated/app_service/v1alpha1/hostingv1alpha1connect"
 )
 
 func main() {

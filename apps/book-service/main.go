@@ -6,7 +6,7 @@ import (
 
 	"connectrpc.com/connect/v2"
 	"connectrpc.com/connect/v2/connecthttp"
-	"toando.de/toando/apis/generated/book-service/v1alpha1/booksv1alpha1connect"
+	"toando.de/toando/apis/generated/book_service/v1alpha1/booksv1alpha1connect"
 )
 
 func main() {

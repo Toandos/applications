@@ -1,5 +1,5 @@
 name: hub
-description: "A central hub for accessing all toando products with a unified native experience"
+description: "A central hub for accessing all toando products with a unified experience"
 publish_to: 'none'
 version: 1.0.0 # Overwritten by ci command
 resolution: workspace
@@ -12,7 +12,7 @@ dependencies:
     sdk: flutter
   material_symbols_icons: ^4.2870.0
   flutter_inappwebview: 6.1.5
-  apis: any
+  toando_apis: any
 
 dev_dependencies:
   flutter_test:
