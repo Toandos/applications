@@ -32,6 +32,21 @@
                 "{projectRoot}/bindings/go/generated"
             ],
             "cache": true
+        },
+        "generate-dart": {
+            "command": "buf generate",
+            "options": {
+                "cwd": "{projectRoot}/bindings/dart"
+            },
+            "inputs": [
+                "{projectRoot}/bindings/dart/buf.gen.yaml",
+                "{projectRoot}/protos/buf.yaml",
+                "{projectRoot}/protos/**/*.proto"
+            ],
+            "outputs": [
+                "{projectRoot}/bindings/dart/generated"
+            ],
+            "cache": true
         }
     }
 }
