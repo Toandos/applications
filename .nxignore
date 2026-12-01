@@ -1,0 +1,7 @@
+# Ignore Flutter platform-specific directories
+apps/**/web
+apps/**/android
+apps/**/ios
+apps/**/macos
+apps/**/windows
+apps/**/linux
