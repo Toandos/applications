@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.3.0](https://github.com/Toandos/applications/compare/v1.2.2...v1.3.0) (2026-12-03)
+
+
+### Features
+
+* Adapt domain driven design for build system ([5e7d7cf](https://github.com/Toandos/applications/commit/5e7d7cf7cafc3a015c614a82278eb1438818e514))
+* Add dart bindings to apis ([9d04276](https://github.com/Toandos/applications/commit/9d042761653432b3fe115050d522075809b2e07a))
+* Add go bindings to api & reorganize file structure ([af704f1](https://github.com/Toandos/applications/commit/af704f198f80846e627b044fb4556b220c32600b))
+* Add hub to apps ([67ebcbf](https://github.com/Toandos/applications/commit/67ebcbf9d0ab39ec5dbe31d21eb415bcde6ea3a5))
+* Basic usage of api go bindings & Update README ([3d1638d](https://github.com/Toandos/applications/commit/3d1638d2d207de118cb03ed6adf95aa4996ff451))
+
+
+### Bug Fixes
+
+* Folder and package names breaking dart bindings ([2ae5a12](https://github.com/Toandos/applications/commit/2ae5a12fd5f350ec0296cee51e5b17eb598431e5))
+* package.json not adapted to new file structure ([d932f66](https://github.com/Toandos/applications/commit/d932f66298cdb2b3d2ead4ebe552f4bfa864a2fb))
+
 ## [1.2.2](https://github.com/Toandos/applications/compare/v1.2.1...v1.2.2) (2026-11-29)
 
 
