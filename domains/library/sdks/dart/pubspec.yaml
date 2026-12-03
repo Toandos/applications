@@ -1,0 +1,8 @@
+name: toando_apis
+publish_to: none
+environment:
+  sdk: ^3.13.0
+resolution: workspace
+
+dependencies:
+  connectrpc: ^2.0.1

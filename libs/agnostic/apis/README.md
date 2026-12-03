@@ -1,2 +1,0 @@
-# APIs
-This folder contains the official interface definitions of all Toando APIs. They are defined using [Protocol Buffers Language](https://protobuf.dev/reference/protobuf/proto3-spec/) and reading them can provide a better understanding of the data being passed in between different services & applications. They are also being used to auto-generate the stubs used by the client & server implementations in different programming languages.

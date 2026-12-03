@@ -1,0 +1,20 @@
+{
+    "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+    "name": "@toando/library-sdk-go",
+    "projectType": "library",
+    "implicitDependencies": ["@toando/library-protos"],
+    "targets": {
+        "build": {
+            "command": "buf generate",
+            "options": {
+                "cwd": "{projectRoot}"
+            },
+            "inputs": [
+                "^default",
+                "{projectRoot}/buf.gen.yaml"
+            ],
+            "outputs": ["{projectRoot}/generated"],
+            "cache": true
+        }
+    }
+}

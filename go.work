@@ -2,7 +2,8 @@ go 1.27.1
 
 // To update run `go work use -r .`
 use (
-	./apps/app-service
-	./apps/book-service
-	./libs/agnostic/apis/bindings/go
+	./domains/hosting/sdks/go
+	./domains/hosting/services/app_service
+	./domains/library/sdks/go
+	./domains/library/services/book_service
 )

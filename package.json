@@ -16,7 +16,6 @@
     "@bufbuild/buf@1.75.0": true
   },
   "workspaces": [
-    "libs/*",
-    "apps/*"
+    "domains/**"
   ]
 }

@@ -1,8 +1,5 @@
-# Applications
-This is the application monorepo contains the source code of all libraries and applications.
+# Toando
+This is the application monorepo containing all source code of toando libraries and applications. It is following [Domain-driven design](https://en.wikipedia.org/wiki/Domain-driven_design) and further documentation for each domain be found in the folder dedicated to it.
 
-## Libraries
-Documentation regarding libraries can be found in the [/libs](/libs) folder.
-
-## Apps
-Documentation regarding apps can be found in the [/apps](/apps) folder.
+## Build system
+All libraries and applications in this repository are currently built using [Nx](https://nx.dev/). For further documentation on how to use it please refer to their documentation.
