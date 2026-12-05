@@ -53,7 +53,7 @@
       "skipVersionActions": true,
       "preVersionCommand": "npx nx run-many -t docker:build",
       "registryUrl": "ghcr.io",
-      "repositoryName": "Toandos/{projectName}"
+      "repositoryName": "toandos/{projectName}"
     }
   }
 }
