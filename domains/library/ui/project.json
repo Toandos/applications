@@ -6,7 +6,7 @@
         "build": {
             "dependsOn":[
                 "^build",
-                { "projects": ["@toando/apis"], "target": "generate-ts" }
+                { "projects": ["@toando/library-sdk-ts"], "target": "build" }
             ]
         }
     }
