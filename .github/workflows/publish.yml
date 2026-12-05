@@ -17,7 +17,7 @@ jobs:
         run: npm ci
 
       - name: Build applications
-        run: npx nx run-many -t build
+        run: npx nx run-many -t build --verbose
 
       - name: Log in to GHCR
         uses: docker/login-action@v4
@@ -27,7 +27,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build and tag Docker images
-        run: npx nx release version --dockerVersionScheme=production
+        run: npx nx release version --dockerVersionScheme=production --verbose
 
       - name: Publish Docker images
-        run: npx nx release publish
+        run: npx nx release publish --verbose
