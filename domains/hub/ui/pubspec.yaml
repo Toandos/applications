@@ -12,7 +12,7 @@ dependencies:
     sdk: flutter
   material_symbols_icons: ^4.2870.0
   flutter_inappwebview: 6.1.5
-  toando_apis: any
+  toando_hosting_sdk: any
 
 dev_dependencies:
   flutter_test:

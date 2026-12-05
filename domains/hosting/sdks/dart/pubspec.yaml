@@ -1,4 +1,4 @@
-name: toando_apis
+name: toando_hosting_sdk
 publish_to: none
 environment:
   sdk: ^3.13.0

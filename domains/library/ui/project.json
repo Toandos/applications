@@ -1,13 +1,5 @@
 {
     "$schema": "../../../node_modules/nx/schemas/project-schema.json",
     "name": "@toando/library-ui",
-    "projectType": "application",
-    "targets": {
-        "build": {
-            "dependsOn":[
-                "^build",
-                { "projects": ["@toando/library-sdk-ts"], "target": "build" }
-            ]
-        }
-    }
+    "projectType": "application"
 }

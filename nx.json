@@ -30,6 +30,10 @@
     "@nx-go/nx-go"
   ],
   "targetDefaults": {
+    "build": {
+      "dependsOn": ["^build"],
+      "cache": true
+    },
     "docker:build": {
       "dependsOn": [
         "build"
