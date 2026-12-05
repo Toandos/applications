@@ -2,6 +2,11 @@
     "$schema": "../../../node_modules/nx/schemas/project-schema.json",
     "name": "@toando/hub",
     "projectType": "application",
+    "release": {
+        "docker": {
+            "repositoryName": "toandos/hub"
+        }
+    },
     "targets": {
         "build": {
             "command": "flutter build web",

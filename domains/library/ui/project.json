@@ -1,5 +1,10 @@
 {
     "$schema": "../../../node_modules/nx/schemas/project-schema.json",
     "name": "@toando/library-ui",
-    "projectType": "application"
+    "projectType": "application",
+    "release": {
+        "docker": {
+            "repositoryName": "toandos/library-ui"
+        }
+    }
 }

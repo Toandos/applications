@@ -1,5 +1,10 @@
 {
     "$schema": "../../../node_modules/nx/schemas/project-schema.json",
     "name": "@toando/accounts-ui",
-    "projectType": "application"
+    "projectType": "application",
+    "release": {
+        "docker": {
+            "repositoryName": "toandos/accounts-ui"
+        }
+    }
 }
